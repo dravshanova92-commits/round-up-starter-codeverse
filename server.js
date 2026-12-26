@@ -530,12 +530,12 @@ if (require.main === module) {
   const port = Number.parseInt(process.env.PORT || "3000", 10);
   const host = "0.0.0.0";
 
-  if (!Number.isInteger(port)  port < 1  port > 65535) {
+  if (!Number.isInteger(port) || port < 1 || port > 65535) {
     throw new Error("PORT qiymati yaroqsiz.");
   }
 
   server.listen(port, host, () => {
-    console.log(Tilga qadam serveri ishga tushdi: http://${host}:${port});
+    console.log(`Tilga qadam serveri ishga tushdi: http://${host}:${port}`);
   });
 }
 
