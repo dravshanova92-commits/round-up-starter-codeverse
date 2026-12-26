@@ -1,0 +1,13 @@
+{
+  "name": "tilga-qadam",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Ingliz tili kursi va tasdiqlanadigan sovg‘a vaucherlari",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "pdfkit": "^0.16.0"
+  }
+}
