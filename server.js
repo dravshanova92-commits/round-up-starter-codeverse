@@ -526,11 +526,16 @@ function createAppServer() {
 
 if (require.main === module) {
   const server = createAppServer();
+
   const port = Number.parseInt(process.env.PORT || "3000", 10);
-  const host = process.env.HOST || "127.0.0.1";
-  if (!Number.isInteger(port) || port < 1 || port > 65535) throw new Error("PORT qiymati yaroqsiz.");
+  const host = "0.0.0.0";
+
+  if (!Number.isInteger(port)  port < 1  port > 65535) {
+    throw new Error("PORT qiymati yaroqsiz.");
+  }
+
   server.listen(port, host, () => {
-    console.log(`Tilga qadam serveri ishga tushdi: http://${host}:${port}`);
+    console.log(Tilga qadam serveri ishga tushdi: http://${host}:${port});
   });
 }
 
